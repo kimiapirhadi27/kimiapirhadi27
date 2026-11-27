@@ -1,4 +1,7 @@
 ## Tools & Skills
-
-![My Skills](https://skillicons.dev/icons?i=ps,ai,id,figma,git)
-<img src="https://cdn.simpleicons.org/canva/00C4CC" width="48" alt="Canva"/>
+<p>
+  <img src="https://cdn.simpleicons.org/adobephotoshop/31A8FF" width="48"/>
+  <img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" width="48"/>
+  <img src="https://cdn.simpleicons.org/adobeindesign/FF3366" width="48"/>
+  <img src="https://cdn.simpleicons.org/canva/00C4CC" width="48"/>
+</p>
