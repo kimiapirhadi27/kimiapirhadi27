@@ -1,3 +1,9 @@
+<div align="center">
+  <a href="#" target="_blank">
+    <img src="github.gif" width="600"/>
+  </a>
+</div>
+
 # 💫 About Me:
 I'm currently working on Adobe graphic applications.<br>I'm learning Indesign and Figma.<br>I'm looking for gaining improvements in this fields.
 
